@@ -1,5 +1,12 @@
 # Docker-cgwire
 
+![badge](https://shieldcn.dev/badge/Crafted%20by%20humans-green.svg?mode=light&logo=ri%3AFaHeart&logoColor=ffffff&labelTextColor=ffffff)
+
+[![](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=FFF&color=3776AB)](https://www.python.org/downloads/release/python-3130/)
+[![](https://img.shields.io/badge/SQL-18-blue?logo=postgresql&logoColor=FFF&color=4169E1)](https://www.postgresql.org/docs/18/)
+[![](https://img.shields.io/badge/Meilisearch-1.31-blue?logo=meilisearch&logoColor=FFF&color=FF5CAA)](https://www.meilisearch.com/)
+[![](https://img.shields.io/badge/License-Apache%202.0-brightgreen.svg)](http://apache.org/licenses/LICENSE-2.0)
+
 Docker compose for [Kitsu](https://kitsu.cg-wire.com/) and [Zou](https://zou.cg-wire.com/)
 
 [TOC]
